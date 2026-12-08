@@ -8,7 +8,7 @@ I build products and run them. Background: large-scale digital services at La Po
 
 ---
 
-## melipelo — case study
+## melifoto — case study
 
 > **In 30 seconds**
 > - A consumer product I designed, built and operate alone, from brand naming (August 2026) to a production chain running end to end (November 2026).
@@ -18,14 +18,14 @@ I build products and run them. Background: large-scale digital services at La Po
 
 ### What it is, and for whom
 
-melipelo turns the photos on your phone into a **pêle-mêle**: a dense, overlapping collage of people *cut out* from their photos (like iPhone stickers), printed and framed, delivered to your door. You drop 30 to 100+ photos, the studio cuts out every person, composes the collage automatically and lets you pick, adjust and order.
+melifoto turns the photos on your phone into a **pêle-mêle**: a dense, overlapping collage of people *cut out* from their photos (like iPhone stickers), printed and framed, delivered to your door. You drop 30 to 100+ photos, the studio cuts out every person, composes the collage automatically and lets you pick, adjust and order.
 
 It is mostly a **gift**: the core customer is the person who organises family presents (birthdays, anniversaries, a new home). The product promise is "a hundred memories in one frame, without scissors or glue". It opens in France for the 2026 holidays, and in the rest of Europe after that.
 
 <!--
 SCREENSHOT 1. Add the image to assets/ and uncomment.
 <p align="center">
-  <img src="assets/studio-composition.png" width="720" alt="The melipelo studio: an automatic composition ready to order">
+  <img src="assets/studio-composition.png" width="720" alt="The melifoto studio: an automatic composition ready to order">
   <br><em>The studio, composition screen: dozens of photos cut out and composed automatically. The customer can shuffle (each layout is a seed), adjust a cut-out, then personalise borders, shadows and background without the layout ever being recomputed.</em>
 </p>
 -->
@@ -117,7 +117,7 @@ A second assistant handles steering: the evening close writes tomorrow's plan, a
 <!--
 SCREENSHOT 2. Add the image to assets/ and uncomment.
 <p align="center">
-  <img src="assets/supervision-dashboard.png" width="720" alt="melipelo progress and supervision dashboard">
+  <img src="assets/supervision-dashboard.png" width="720" alt="melifoto progress and supervision dashboard">
   <br><em>The progress dashboard: countdown to launch, burn-up of the launch milestone, and the gauges I steered the build with. Updated every evening by the closing routine.</em>
 </p>
 -->
@@ -143,5 +143,5 @@ From the Le Wagon Data Science & AI programme:
 
 - LinkedIn: [linkedin.com/in/dcarelli](https://www.linkedin.com/in/dcarelli)
 <!-- Uncomment once the shop is open to the public:
-- melipelo: [melipelo.com](https://melipelo.com)
+- melifoto: [melifoto.com](https://melifoto.com)
 -->
